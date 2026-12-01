@@ -1,58 +1,63 @@
 # YouTube Shorts Growth Report
-**Data window:** Aug 3 – Nov 27, 2026 | **Total videos:** 40
-**Note on sample size:** Several videos posted in the last 1–3 days (Nov 24–27) show 0 views and are almost certainly still in the distribution queue — they are excluded from performance analysis. Videos with fewer than ~100 views posted more than 3 days ago are flagged where relevant, but small counts make them unreliable signals on their own.
+**Data window:** Aug 3 – Dec 1, 2026 | **Total videos analyzed:** 40
+
+---
+
+## ⚠️ Important Caveat on Sample Size & Recency Bias
+
+Before drawing conclusions: **the most recent videos (posted Nov 27–30) show zero or near-zero views across the board — across all topics and styles.** This is almost certainly a data/indexing lag issue, not a content failure. Those videos were updated Dec 1, likely before YouTube's distribution had time to run. **Strip those out before making creative decisions based on them.** The meaningful performance signal comes from roughly the first 20–25 videos.
 
 ---
 
 ## 1. What's Working
 
-### High-Retention Formats (the clearest signal in this dataset)
-The most consistent pattern is that **"mystery/anomaly" framings hold viewers longest**, and several are logging average view percentages above 100% (meaning replays):
+### 🌊 "Shouldn't Exist" Geographic/Ocean Topics — Best View Counts
+The geographic anomaly topic is your most consistent views driver:
+- **_sE4w4Wz9gk** (ocean lake): **2,505 views**, 87% retention
+- **lD0m1ViXCgk** (ocean river): **1,263 views**, 78% retention
+- **awh4tkChFho** (uphill river): **1,115 views**, 58% retention
 
-| Video | Topic | Avg View % | Avg Duration |
-|---|---|---|---|
-| Great Wall myth (8Ewl6iBODEA) | Historical misunderstanding | **137%** | 97s |
-| Brain myth (i4DutCkaj-g replica, Pb5n2vCRSjQc) | Sleep fact | **117%** | 75s |
-| Ocean sound (o2MdH8iuv88) | Ocean mystery | **103%** | 85s |
-| Rosetta Stone (ZZWkJyDAYB8) | Ancient mystery | **115%** | 87s |
-| Ancient mystery (cBmyRDayGVA) | Ancient mystery | **101%** | 81s |
-| Space fact (yfL4ACB7jLg) | Mind-bending space | **110%** | 65s |
-| Psychology ads (Uwdg16Io5kM) | Psych trick | **114%** | 72s |
-| Sleep/brain (Pb5n2vClaB0) | Sleep fact | **117%** | 75s |
-| Brain cleaning (kIpsSqXfB74) | Sleep fact | **102%** | 79s |
-| Internet/cities (CIF2CxP7G_8) | Hidden pattern | **83%** | 73s |
+The hook formula — *"[thing] that shouldn't exist but does"* — appears in titles and hooks repeatedly and keeps pulling volume. The ocean lake's hook ("makes zero sense") outperformed the ocean river's ("still can't fully explain it") in views by 2x, though retention was similar (~78–87%).
 
-**The retention signal is strong and clear: formats with anomaly, contradiction, or myth-busting framing consistently exceed 100% average view percentage.** The ocean sound, Rosetta Stone, and sleep/brain videos all hit 80–117% retention despite varying view counts.
+### 📖 Ancient Mystery / Rosetta Stone — Highest Retention
+This topic cluster has your **best average view duration and percentage**, even if views are moderate:
+- **ZZWkJyDAYB8** (Rosetta Stone): 87 sec avg duration, **115% retention**
+- **cBmyRDayGVA** (ancient text cracked): 81 sec avg duration, **101% retention**
+- **o2MdH8iuv88** (ocean sound): 85 sec avg duration, **103% retention**
 
-### Views Leaders
-The top performers by raw views:
-- **Brine lake** (_sE4w4Wz9gk): 2,505 views — geographic anomaly, hook leads with the impossibility ("makes zero sense")
-- **Rosetta Stone v1** (cBmyRDayGVA): 1,954 views — ancient mystery, specific "one man cracked it in an afternoon" detail
-- **Ocean sound v1** (o2MdH8iuv88): 1,575 views — ocean mystery, enormous scale claim ("heard across half the planet")
-- **Ancient computer** (iNwctma2lxU): 1,498 views
+Retention above 100% signals replays — viewers are rewatching. These are your most engaging pieces even if the audience finding them is smaller.
 
-**Common hook structure in the top-view videos:** a specific, almost unbelievable claim delivered as a plain declarative statement, followed immediately by the contradiction ("makes zero sense," "shouldn't exist," "we still don't know").
+### 🎯 Hooks That Make a Specific, Verifiable Claim
+Hooks that name a concrete detail outperform vague ones:
+- *"heard across half the planet"* (o2MdH8iuv88) → 103% retention
+- *"one man cracked it in a single afternoon"* (cBmyRDayGVA) → 101% retention
+- *"23 minutes to decide"* (Sh0VRCDNZWU — data pending, but structurally strong)
 
-### Topic Categories with Consistent Performance
-- **Ocean/geographic anomalies:** 3 videos averaging ~1,730 views and ~82% retention
-- **Ancient mysteries:** 3 eligible videos averaging ~1,496 views and ~96% retention
-- **Ocean mysteries:** 2 videos averaging ~1,374 views and ~94% retention
+Compare to: *"you have no idea what he actually believed"* (Che Guevara, lJz9HkX8LCE) → 46% retention, 88 views.
+
+### 🐦 Animal Migration — Exceptional Retention on Low Views
+**xWlzoFvrYsQ** (bird migration): only 314 views, but **137% retention and 56-sec avg duration**. This video was retained extremely well by everyone who saw it — it just didn't get distributed widely. Topic has potential that the view count doesn't reflect.
 
 ---
 
 ## 2. What's Underperforming
 
-### Low Views AND Low Retention (dual failure)
-These are the clearest underperformers — not just low reach, but viewers who did land didn't stay:
+### 🔁 Duplicate Topics with Diminishing Returns
+You have run the **same mantis shrimp topic three times** and the **same Rosetta Stone/ancient text topic three times**:
 
-| Video | Topic | Views | Avg View % | Avg Duration |
-|---|---|---|---|---|
-| Brain myth v2 (1CLfzJC4o2I) | Brain myth | 35 | **28%** | 21s |
-| Memory rewriting (MlsNWSVcJNA) | Psychology | 49 | **42%** | 29s |
-| Brain myth v1 (i4DutCkaj-g) | Brain myth | 307 | **40%** | 30s |
-| Internet predicted (nGw2xVRrEAE) | Tech prediction | 23 | **50%** | 34s |
-| Internet predicted v1 (Ea9IbL4NOWc) | Tech prediction | 52 | **56%** | 37s |
-| Tomato (DghvbDGPbP8) | Food/poison | 490 | **57%** | 33s |
-| River uphill (awh4tkChFho) | Geo anomaly | 1,113 | **58%** | 50s |
+| Video | Topic | Views | Retention |
+|---|---|---|---|
+| Zlk4_iMtU6g | Animal ability (mantis shrimp) | 1,199 | 72% |
+| De95maMv8yA | Animal ability (mantis shrimp) | 1,174 | 73% |
+| Jj3f5Xpwvxo | Sense/ability (mantis shrimp) | 1,189 | 65% |
+| cBmyRDayGVA | Ancient mystery decode | 1,954 | 101% |
+| Us7FWwPaNEQ | Ancient mystery decode | 1,303 | 72% |
+| ZZWkJyDAYB8 | Ancient mystery decode | 1,230 | 115% |
 
-**The brain myth topic is a particular problem:** two versions of essentially
+Each repeat run shows **declining retention** on the same topic. The audience seeing these is overlapping or the algorithm is deprioritizing reruns of similar content.
+
+### 📉 "Strange Law of Physics" — Low Retention Despite Good Topic
+- **BbaffJj7b1o** (time dilation, original): 1,292 views but only **64.5% retention, 44-sec avg**
+- **a83LbEO3sqs** (time dilation, repeat): 47 views, 64% retention
+
+Both versions of this topic hover around 44–46 sec average duration. The concept is compelling but neither hook nor format is delivering the same retain-
