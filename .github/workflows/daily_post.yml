@@ -2,10 +2,9 @@ name: Daily Short Post
 
 on:
   schedule:
-    - cron: "0 16 * * *"   # 16:00 UTC (8 AM Pacific)  - stock footage
-    - cron: "0 19 * * *"   # 19:00 UTC (11 AM Pacific) - stock footage
-    - cron: "0 23 * * *"   # 23:00 UTC (3 PM Pacific)  - stock footage
-    - cron: "0 3 * * *"    # 03:00 UTC (7 PM Pacific)  - stock footage
+    - cron: "0 16 * * *"   # 16:00 UTC (8 AM Pacific)
+    - cron: "0 20 * * *"   # 20:00 UTC (12 PM Pacific)
+    - cron: "0 1 * * *"    # 01:00 UTC (5 PM Pacific)
   workflow_dispatch:        # lets you trigger it manually from the Actions tab
     inputs:
       style:
