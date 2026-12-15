@@ -1,60 +1,58 @@
 # YouTube Shorts Growth Report
-**Data window:** Aug 3 – Dec 7, 2026 | **Sample size:** 42 videos
+**Data window:** Aug 3 – Dec 15, 2026 | **Total videos analyzed:** 40
 
 ---
 
-> ⚠️ **Sample size caveat:** Many videos posted after Nov 28 have fewer than 72 hours of data as of the Dec 8 update. Their view counts are almost certainly not final. Treat all recency-based conclusions as directional, not definitive. The clearest signals come from the ~12 videos with 2+ weeks of data.
+> ⚠️ **Sample size caveat up front:** 11 of the 40 videos show 0–2 views and were posted within the last 1–2 days of the data pull (Dec 12–15). These almost certainly haven't been distributed yet by the algorithm and should **not** be treated as content failures. They're excluded from performance analysis below unless specifically noted. That still leaves ~29 videos with meaningful signals, which is a reasonable (if modest) dataset — patterns here are directional, not statistically definitive.
 
 ---
 
 ## 1. What's Working
 
-### High-retention topics with long watch time
+### 🏆 Retention is the standout metric — and it clusters by topic
 
-The strongest performers by average view duration and retention percentage are concentrated in a few topic/format clusters:
+The clearest signal in this data isn't views — it's **average view percentage**, which separates genuinely engaging content from content that gets clicked but abandoned.
 
-| Video | Topic | Avg Duration | Avg View % | Views |
-|---|---|---|---|---|
-| Mysterious Ocean Sound | Ocean mystery | 85s | 103% | 1,575 |
-| Rosetta Stone (ZZWkJyDAYB8) | Ancient decoding | 87s | 115% | 1,231 |
-| Ancient Mystery (cBmyRDayGVA) | Ancient decoding | 81s | 101% | 1,954 |
-| Body in Space | Space/body | 48s | **143%** | 918 |
-| Bird Migration | Animal migration | 44s | 109% | 487 |
+| Video | Topic | Avg View % | Avg Duration |
+|---|---|---|---|
+| Ancient 2,000-Year-Old Battery (Efijh9RNm7Q) | Ancient tech | **138.0%** | 51s |
+| Rosetta Stone (ZZWkJyDAYB8) | Ancient mystery decoding | **115.4%** | 87s |
+| You Have Never Seen the Present (DFFhcw_iL2Q) | Fact about light/time | **123.7%** | 35s |
+| Ocean Sound (o2MdH8iuv88) | Ocean mystery | **103.1%** | 85s |
+| Rosetta Stone - original (cBmyRDayGVA) | Ancient mystery decoding | **100.9%** | 81s |
+| Undersea River (lD0m1ViXCgk) | Geographic feature | **77.8%** | 52s |
+| Undersea Lake (\_sE4w4Wz9gk) | Geographic feature | **87.0%** | 53s |
 
-**Three things these share:**
+**View percentages above 100% indicate rewatching**, which is a strong quality signal on Shorts. Four videos crossed that threshold — all in the "ancient mystery/technology" and "ocean/geography" categories.
 
-1. **"Shouldn't be possible" framing.** The top-retention hooks all contain a built-in paradox or impossibility: *"a sound so loud it was heard across half the planet — and we still don't know what made it"*; *"cracked it in a single afternoon"*; *"your blood would boil — but that's not even the worst part."* The viewer has to stay to resolve the tension.
+**The two highest-retention topics are:**
+- **Ancient decoding / technology** — ZZWkJyDAYB8 (115%), cBmyRDayGVA (101%), Efijh9RNm7Q (138%). Average view % across these three: **~130%**
+- **Ocean/geography features that "shouldn't exist"** — o2MdH8iuv88 (103%), \_sE4w4Wz9gk (87%), lD0m1ViXCgk (78%)
 
-2. **Ancient decoding is your single most consistent topic.** Across three videos (cBmyRDayGVA, ZZWkJyDAYB8, Us7FWwPaNEQ), average view duration ranged from 57–87 seconds and retention from 72–115%. Even the weakest of the three (Us7FWwPaNEQ, 57s / 72%) cleared the channel average. No other topic shows this consistency across multiple posts.
+### Hook patterns that correlate with retention
 
-3. **Ocean/geographic features perform above average on views.** The underwater lake (_sE4w4Wz9gk) is your top-viewed video at 2,506 views with 87% retention. The underwater river (lD0m1ViXCgk) also reached 1,266 views. These topics appear to have genuine discovery potential.
+High-retention videos tend to open with a **direct, simple, single-sentence impossibility**:
+- *"There's a lake sitting on top of the ocean — and it makes zero sense."* → 87% retention
+- *"This ancient text stumped the world's smartest minds for over a thousand years."* → 115% retention
+- *"This ancient battery worked 2,000 years ago — and nobody knows why they built it."* → 138% retention
 
-**Retention over 100%** on five videos (ocean sound, Rosetta Stone, ancient mystery, body in space, bird migration) is a strong signal — viewers are rewatching or the algorithm is re-serving the video after initial completion. These are the ones most worth doubling into.
+These hooks share a structure: **[thing exists] + [why that's impossible/strange]**, delivered in one breath. The viewer immediately has a question they need answered.
+
+### Best view-count performer
+**Undersea Lake** (\_sE4w4Wz9gk): **2,507 views** — the only video to clearly break away from the 1,000–1,500 pack. It combines the strongest topic category (geographic impossibility) with one of the cleaner hooks. Also the **top subscriber converter** at 10 subs gained, which is notably higher than any other video.
 
 ---
 
 ## 2. What's Underperforming
 
-### Catastrophic view counts on recent illustrated videos
+### ❌ The "stock" batch posted Dec 5–14 is struggling badly (where data exists)
 
-Several videos have 2–5 views despite being posted 1–2 weeks ago:
+Among videos with more than a day or two to accumulate views, the recent stock-style videos are significantly underperforming earlier content:
 
-| Video | Topic | Views | Avg View % | Style |
+| Video | Topic | Views | Avg View % | Avg Duration |
 |---|---|---|---|---|
-| Accidental invention (6gI-_0tT3F0) | Invention | 3 | 0% | Illustrated |
-| Sharks/Heartbeat (3nCAgQK85vo) | Animal sense | 4 | 13% | Illustrated |
-| City size law (e4mJ3cJ2ZMg) | City patterns | 5 | 92% | Illustrated |
-| Milan smile law (M6kbGHJRpm0) | Strange law | 5 | 18% | Illustrated |
-| Language/goodbye (wT_Lmw-OcRc) | Language fact | 5 | 59% | Illustrated |
-| Dead language (BEufXKCuakY) | Ancient decoding | 2 | 0% | Illustrated |
-
-**Critical finding: Every video with ≤5 views is tagged "illustrated."** This is not coincidental — it's a consistent pattern across different topics. By contrast, stock-footage videos on the same or similar topics (e.g., cBmyRDayGVA, same ancient decoding topic, stock-adjacent, 1,954 views) perform dramatically better. The illustrated format appears to be either not getting initial impressions from the algorithm, or viewers are swiping away faster.
-
-The one counter-data point: `e4mJ3cJ2ZMg` (city size, illustrated) has 92% retention on 5 views — but 5 views is too small to mean anything.
-
-### Weak topic categories (beyond the format issue)
-
-Controlling where possible for format, these topics underperform on retention:
-
-- **"Historical event most people misunderstand"** (Library of Alexandria): 48 views, 12s avg duration, **37.6%** retention — lowest of any video with meaningful views
-- **"Single day that changed everything"** (pHP
+| Cognitive bias / Authority (DhWY2Mtv2R0) | Cognitive bias | 99 | 37.9% | 12s |
+| Psychological trick / Advertisers (-MtZffDzBlc) | Psych trick | 3 | 11.1% | 4s |
+| Common phrase origin (kGHzg7QZReI) | Idiom origin | 79 | 27.5% | 9s |
+| Accidental invention - Kevlar (n-Pbvl6UfjY) | Accidental invention | 602 | 43.0% | 15s |
+| Single day in history (pHPCXGdQi88) | History | 399 | 43.4
