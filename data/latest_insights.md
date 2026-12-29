@@ -1,64 +1,57 @@
 # YouTube Shorts Growth Report
-**Data window:** Aug 3 – Dec 21, 2026 | **Videos analyzed:** 38 | **Report generated:** Dec 21, 2026
+**Data window:** Aug 3 – Dec 29, 2026 | **Sample:** 40 videos
 
 ---
 
-## ⚠️ Upfront Caveat on Sample Size & Timing
-
-Before drawing conclusions: **the most important variable in this dataset isn't topic or hook — it's age.** The top-performing videos are 2–4 months old; the bottom performers were posted within the last 10 days. Shorts often need 2–6 weeks to fully distribute. At least 12 videos posted after Dec 11 should be treated as **too early to evaluate**. This report will flag where conclusions are tentative vs. where the data is reasonably solid.
-
-There's also a clear **style split**: earlier videos appear to lack a "stock" label (likely a different production format), while everything from Nov 28 onward is tagged `"style": "stock"`. This is a potential confound — format may matter as much as topic.
+> **⚠️ Sample Size Caveat — Read First**
+> There is a critical confound in this dataset that must be acknowledged before drawing any conclusions: **the 10 oldest videos (Aug–Nov) have had weeks to months to accumulate views and watch time; the ~25 videos posted Dec 18–28 have had 1–11 days.** Many of the "low performers" may simply be too new to judge. Where this matters, it will be flagged explicitly. Conclusions are drawn only where the data genuinely supports them.
 
 ---
 
 ## 1. What's Working
 
-### **A. Ocean/geography "impossible things that exist" — strongest retention**
+### High Retention is the Clearest Signal
+The standout pattern is **average view percentage**, which is the most age-neutral metric here. Several videos significantly over-indexed on retention regardless of view count:
 
-The two clearest retention leaders in the dataset are ocean-related "shouldn't exist" topics:
-
-| Video | Avg View Duration | Avg View % | Views |
+| Video | Topic | Avg View % | Avg Duration |
 |---|---|---|---|
-| Ocean Sound (o2MdH8iuv88) | 85s | 103% | 1,575 |
-| Ocean Lake (\_sE4w4Wz9gk) | 53s | 87% | 2,507 |
-| Ocean River (lD0m1ViXCgk) | 52s | 78% | 1,266 |
+| ZZWkJyDAYB8 | Ancient mystery (Rosetta Stone) | **115.4%** | 87s |
+| o2MdH8iuv88 | Ocean mystery (The Bloop) | **103.1%** | 85s |
+| cBmyRDayGVA | Ancient mystery (Rosetta Stone v1) | **100.9%** | 81s |
+| _sE4w4Wz9gk | Geographic feature (brine lake) | **87.0%** | 53s |
+| lD0m1ViXCgk | Geographic feature (ocean river) | **77.8%** | 52s |
 
-103% and 87% view percentage means people are rewatching these. That's the strongest retention signal in the entire dataset. The hook structure — **"there's an X in the ocean that does Y — and it shouldn't exist"** — appears to be resonating.
+Percentages above 100% indicate **replays**, which is a strong signal that viewers are rewatching — a behavior YouTube's algorithm rewards. This is happening on three distinct videos, all in the **ancient mystery** and **ocean/geographic anomaly** topic clusters.
 
-### **B. "Ancient decoding" topic drives the highest raw retention**
+### The "Shouldn't Exist" and "Can't Explain" Hook Structures
+The top-retention hooks share a specific structure: they **establish an apparent impossibility or paradox, then immediately create a gap the viewer needs to close.**
 
-Three videos on the same topic show a consistent pattern:
+- *"There's a lake sitting on top of the ocean — and it makes zero sense."* → 87% retention
+- *"There's a sound in the ocean so loud it was heard across half the planet — and we still don't fully know what made it."* → 103% retention
+- *"This ancient text stumped the world's smartest minds for over a thousand years."* → 115% retention
 
-| Video | Avg View Duration | Avg View % |
-|---|---|---|
-| Rosetta Stone (ZZWkJyDAYB8) | 87s | **115%** |
-| Ocean Sound (cBmyRDayGVA) | 81s | **101%** |
-| Stone Silent 1,400 Years (Us7FWwPaNEQ) | 57s | 72% |
+All three retain better than any other video in the set. The common thread: **the mystery is unresolved or counterintuitive, not just surprising.**
 
-The Rosetta Stone and "2,000-year-old text" videos are the two highest-retention pieces in the whole dataset — both above 100%. Note: the top two use **specific human drama** in the hook ("one man cracked it in a single afternoon," "smartest minds for over a thousand years") vs. the weaker third which is more generic. The specific human angle appears to outperform the vague one, though with only three examples this is a hypothesis, not a conclusion.
+Compare to the time dilation video (BbaffJj7b1o), which opens with *"That's not science fiction — it's happening to you right now."* The fact is stated and resolved in the hook itself — there's less reason to keep watching. It lands at 64.6% retention.
 
-### **C. Views leader: "Ocean Lake" at 2,507 views**
-
-`_sE4w4Wz9gk` ("There's a Lake at the Bottom of the Ocean That Kills Everything It Touches") is the top-viewed video by a meaningful margin. Its hook creates genuine paradox ("a lake sitting on top of the ocean"), the title adds stakes ("kills everything"), and it combines geography + danger. It's the only video breaking 2,000 views.
-
-### **D. "Shouldn't exist" framing correlates with better performance**
-
-Across topics, hooks using the words "shouldn't exist," "makes zero sense," "can't explain," or "still don't know" tend to appear in higher-performing videos. This is a small-sample observation, not a statistically solid finding, but it's directionally consistent.
+### Ancient Mystery Topic Has Consistent Depth
+The "decoding of an ancient mystery" topic produced three videos. Two of them (cBmyRDayGVA at 101%, ZZWkJyDAYB8 at 115%) show the highest retention in the entire dataset. The third (Us7FWwPaNEQ) dropped to 72% — notably, its hook (*"This stone sat silent for 1,400 years — until one discovery unlocked every secret inside it"*) is vaguer and less specific than the others. The two high-retention versions name a concrete impossibility; the weaker one relies on vague payoff language.
 
 ---
 
 ## 2. What's Underperforming
 
-### **A. The December stock-video batch is dramatically weaker — but age is a confound**
+### The December "Stock" Batch Has a Serious Problem — But Age Is Only Part of the Story
+27 videos were posted between Dec 18–28 and are labeled `"style": "stock"`. Most have single-digit or zero views. **For videos posted 1–3 days before the data snapshot (Dec 26–28), zero views is expected** — there is genuinely not enough data to evaluate them.
 
-Every video posted after Dec 11 (all tagged `"style": "stock"`) is performing far below the earlier cohort:
+However, the videos posted Dec 18–22 have had 7–11 days and are still dramatically underperforming the older cohort. That gap is too large to explain by age alone:
 
-| Video | Posted | Views | Avg View % |
+| Video | Days Live (approx.) | Views | Avg View % |
 |---|---|---|---|
-| Columbus (2qchYJafUFg) | Dec 16 | 6 | 7.5% |
-| Glowing Ocean (4SYr9YtXFbQ) | Dec 17 | 15 | 16.5% |
-| Rain Storm (S7ySomu1sO8) | Dec 18 | 10 | 24.3% |
-| City Infrastructure (nbmve7dWDdI) | Dec 14 | 108 | 27.8% |
-| Bar Bird Migration (5Zw_mWEydos) | Dec 17 | 606 | 26.4% |
+| S7ySomu1sO8 (storm/rain) | ~11 days | 12 | 19.1% |
+| WfAaBe4gQ80 (brain myth) | ~11 days | 889 | 25.1% |
+| SLyW8SN7zTk (diamond dust) | ~10 days | 63 | 44.7% |
+| a5-77NPsiu4 (rejected scientist) | ~10 days | 229 | 41.6% |
+| 6b93Xw1lV-Y (body in space) | ~9 days | 29 | 43.1% |
 
-**Critically:** most of these are 5–10 days old. Shorts often don't fully distribute for 2–4 weeks. **Do not kill these topics based on current numbers alone.** However, the view percentage figures — especially 7.5% and 16.5
+For
